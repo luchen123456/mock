@@ -1,0 +1,5 @@
+{
+  "name": "Mock TikTok Shop Seller Center",
+  "description": "A mock TikTok Shop Seller Center 'Create Listing' page designed for RPA testing with stable selectors and simulated behaviors.",
+  "requestFramePermissions": []
+}
